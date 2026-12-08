@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Portfolio</title>
+<meta name="claude:search" content="A five-page writing portfolio website for a university writing course, with Home, Reflection, Literacy Narrative, Research Article and Bibliography pages. Visitors switch pages from a top navigation bar and read each essay in a clean column. Navy and gold palette with an illustrated stack of papers on the home page. A student final portfolio, similar to a Wix portfolio site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, academic, quietly proud — a finished body of work.
+   IDEA: a bound course portfolio: tabbed folder, each tab a paper.
+   PICTURE: a fanned stack of three papers on the home page, one per piece.
+   COLOUR and TYPE: Aggie navy + gold on white; Archivo wide headings, Newsreader for essays.
+   LAYOUT: sticky top nav, one reading column per page, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1626);--ink:light-dark(#0f1b2d,#e8edf5);--mute:light-dark(#5b6678,#9aa6b8);--navy:light-dark(#022851,#0f2c52);--gold:#ffbf00;--line:light-dark(#e3e7ee,#22324a);--paper:light-dark(#ffffff,#13233a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Newsreader",Georgia,serif;overflow-x:clip}
+h1,h2,h3,nav,.brand,footer,.btn{font-family:"Archivo",system-ui,sans-serif;font-stretch:110%}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+.bar{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.brand{font-weight:800;font-size:19px;letter-spacing:.01em;text-decoration:none;margin-right:auto}
+.brand span{color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:6px;text-decoration:none;font-size:15px;font-weight:600;color:#d7e0ee}
+nav a:hover{background:#ffffff14;color:#fff}
+nav a[aria-current=page]{color:#022851;background:var(--gold)}
+nav a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<header>
+  <div class="bar">
+    <a class="brand" href="#home">Final <span>Portfolio</span></a>
+    <nav aria-label="Site">
+      <a href="#home">Home</a>
+      <a href="#reflection">Reflection</a>
+      <a href="#literacy-narrative">Literacy Narrative</a>
+      <a href="#research-article">Research Article</a>
+      <a href="#bibliography">Bibliography</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.view{display:none}.view.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hero{background:var(--navy);color:#fff}
+.hero .in{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin:0 0 14px;font-weight:800;text-wrap:balance}
+.hero p{font-size:19px;color:#c9d5e6;margin:0 0 26px;max-width:34em}
+.hero .fig{min-height:340px;position:relative}.hero .fig svg{position:absolute;inset:0;width:100%;height:100%}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none;background:var(--gold);color:#022851}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffff55}
+.cards{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{display:block;text-decoration:none;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--paper);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.card h3{margin:0 0 6px;font-size:20px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.card .n{font-family:"Archivo";font-weight:800;color:var(--gold);font-size:14px}
+@media(max-width:800px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .fig{min-height:260px}.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="view" id="home">
+  <div class="hero band">
+    <div class="in">
+      <div>
+        <h1>Final Portfolio</h1>
+        <p>Explore the work of Ding Junfu Nex — writing from UWP 1Y at UC Davis.</p>
+        <div class="btns">
+          <a class="btn" href="#reflection">Start with the reflection</a>
+          <a class="btn ghost" href="#research-article">Read the research article</a>
+        </div>
+      </div>
+      <div class="fig" aria-hidden="true">
+        <svg viewBox="0 0 420 340" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <g id="lines"><rect x="28" y="70" width="150" height="7" rx="3"/><rect x="28" y="90" width="170" height="7" rx="3"/><rect x="28" y="110" width="140" height="7" rx="3"/><rect x="28" y="130" width="165" height="7" rx="3"/><rect x="28" y="150" width="120" height="7" rx="3"/><rect x="28" y="180" width="170" height="7" rx="3"/><rect x="28" y="200" width="150" height="7" rx="3"/><rect x="28" y="220" width="160" height="7" rx="3"/></g>
+          </defs>
+          <ellipse cx="215" cy="318" rx="170" ry="14" fill="#00000040"/>
+          <g transform="translate(70 40) rotate(-12 115 140)"><rect width="230" height="280" rx="6" fill="#dfe6f1"/><rect x="28" y="30" width="90" height="12" rx="4" fill="#022851" opacity=".5"/><use href="#lines" fill="#022851" opacity=".18"/></g>
+          <g transform="translate(110 30) rotate(-3 115 140)"><rect width="230" height="280" rx="6" fill="#f2f5fa"/><rect x="28" y="30" width="110" height="12" rx="4" fill="#022851" opacity=".6"/><use href="#lines" fill="#022851" opacity=".2"/></g>
+          <g transform="translate(150 24) rotate(7 115 140)"><rect width="230" height="280" rx="6" fill="#fff"/><rect x="0" y="0" width="230" height="8" rx="4" fill="#ffbf00"/><rect x="28" y="30" width="130" height="14" rx="4" fill="#022851"/><use href="#lines" fill="#022851" opacity=".28"/><rect x="28" y="250" width="60" height="7" rx="3" fill="#ffbf00"/></g>
+          <path d="M360 40 l10 -26 l10 26 z" fill="#ffbf00"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="cards">
+      <a class="card" href="#reflection"><span class="n">Part 1</span><h3>Reflection</h3><p>A reflection on the quarter and how my writing changed.</p></a>
+      <a class="card" href="#literacy-narrative"><span class="n">Part 2</span><h3>Literacy Narrative</h3><p>How the writing formulas of an IB school shaped me as a writer.</p></a>
+      <a class="card" href="#research-article"><span class="n">Part 3</span><h3>Research Article</h3><p>Micromobility and pedestrian conflict on the UC Davis campus.</p></a>
+      <a class="card" href="#bibliography"><span class="n">Part 4</span><h3>Bibliography</h3><p>The sources behind the research article, with annotations.</p></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.doc{max-width:760px;margin:auto}
+.doc h1{font-size:clamp(34px,5vw,48px);line-height:1.05;margin:0 0 22px;font-weight:800;text-wrap:balance}
+.doc h1::after{content:"";display:block;width:56px;height:5px;background:var(--gold);margin-top:16px;border-radius:3px}
+.doc h2{font-size:24px;line-height:1.2;margin:32px 0 10px;text-align:center;font-family:"Newsreader",serif;font-weight:600;font-stretch:normal}
+.doc h3{font-size:18px;margin:28px 0 6px}
+.doc p{margin:0 0 1em}
+.indent p{text-indent:2.5em}
+.mla{margin:0 0 24px;line-height:1.5}
+.note{font-family:"Archivo";font-size:13px;color:var(--mute);border:1px dashed var(--line);border-radius:8px;padding:8px 12px;margin:0 0 26px}
+.refs p{padding-left:2.5em;text-indent:-2.5em}
+.doc h3.sec{font-size:24px;margin:44px 0 10px}.doc h4{font:600 19px/1.3 "Newsreader",serif;margin:28px 0 8px}.ip{text-indent:2.5em}.survey{margin:0 0 1em;padding-left:1.6em}.survey li{margin:0 0 6px}figure{margin:24px 0 28px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}figure img{display:block;width:100%;height:auto}
+.entry{margin:0 0 28px}.entry .cite{padding-left:2.5em;text-indent:-2.5em;margin:0 0 8px}.entry .cite a{overflow-wrap:anywhere;color:var(--mute)}.entry .ann{margin:0 0 0 2.5em;color:var(--ink)}
+</style>
+<section class="view band" id="reflection">
+  <article class="doc">
+    <h1>Reflection</h1>
+    <div class="indent">
+      <p>Prior to the start of this course, I perceived writing as a formulaic task. All the subjects at my IB school were standardized along certain lines: PEE paragraphs for English, claim-and-statistic paragraphs for Geography, and a set order of sections for physics and chemistry lab reports. I read mark schemes more carefully than the texts and saw the rubric as my reader. I became quick, tidy and organized from the formulas but also couldn't do anything without instructions.</p>
+      <p>In this quarter, I began to see structure in a new light through my literacy narrative, Anne Lamott's "Shitty First Drafts," peer review, a one-on-one meeting with my instructor, and a research paper on e-scooter conflicts at UC Davis. Where I used to think of it as a container I filled with stuff, I now think of it as something that a genre and an audience and a purpose want and demand, and something that I choose.</p>
+      <p>This is the first assignment that really directed my attention towards this habit: literacy narrative. The prompt enquired about experiences of reading and writing that happened in the past and gave no set format. Reflecting on my last IB English exam essay on Othello and Death and the Maiden, in which I walked into the exam with all sorts of memorized "universal" quotes and put together an essay, I was hit with the idea of how much I relied on templates. It was a habit now to follow them. The genre pushed back on the formula: a narrative works through specific moments and an honest voice, not a thesis and three body paragraphs. Warner argues that when students are rewarded for meeting criteria, they are taught to perform rather than think and Wesley argues that the five-paragraph theme is a box for ideas. I half agreed, because these formulas were my lifesavers during timed exams; I said that in my own essay, which was new for me.</p>
+      <p>This research article made me see this genre from another perspective. Literature review, methods, results, limitations, future work are conventions that accompany a research article. Initially I thought I was going back to the lab report and I had told my instructor this in the one-to-one meeting with her, as I was afraid I would remain in my comfort zone. As I was writing it, however, I saw that there is a reader for every section. My Limitations section was not like the IB chemistry error sources that I invented from time to time to get marks. A reader who wants to use the 36.1 near-misses per 1,000 e-scooter passes should appreciate that the figure is based on just 15 near-miss incidents observed by a single individual. I learned that genre conventions write down what is needed by a community of readers. As the report was not very flexible, I decided to demonstrate my own way of doing things by using the form of the portfolio (a website).</p>
+      <p>How I started really changed after reading Lamott's “Shitty First Drafts.” She's saying very few good articles start out as good articles and that the job of the first draft is to merely exist. In high school I could get bogged down for days until I got the structure and flow correct before writing a sentence. For our in-class task I wrote some tips on how to get past writer's block which I then used for the research article. My first drafts were written in the future tense, took a plan-like tone and had some awkward paragraphs. That was fine. My final version is what I saw and could only get to by rewriting what was already there.</p>
+      <p>Peer review provided me with an objective perspective, a perspective that I wouldn't have been able to provide for myself. My reviewers challenged my data collection process and called attention to aspects of it that I didn't discuss in my introduction. The vast majority of their comments led to the same issue: I knew UC Davis and my project so well that I thought everyone else did.</p>
+      <p>I made four types of changes in response in the final draft. The first is ambiguous sentences which I clarified. Secondly, I included background information about the situation at UC Davis – 23 crash hotspots from the 2024–25 Campus Travel Survey, 152,833 trips by Spin, and the campus speed limit of 24 km/h with no signs and rarely enforced. Third, I had the opportunity to define terms that readers may not have understood, including my definition of a near-miss and Brown et al.'s "impeding access" definition of parking. Fourth: I rephrased sentences which were difficult to read. This concern of data collection also resulted in the Limitations section of the study, where I say the data were taken only one time at each site from a single noon peak hour by one person counting in real time.</p>
+      <p>All of these edits have altered my perception of the audience. My IB reader was an examiner who was familiar with the material and checking criteria. The peer review students seemed to be the true readers of a research paper: smart but not inside my skull. As it was I had to be sure to articulate what I had been intending to signal to them.</p>
+      <p>I have learned something new that will influence my writing going forward. As a future physics student, I will continue to make lab reports, and I think it is important to have an expected format in science for others to check/reproduce. What I will do – rather than filling it, I will ask the following: What does each part do for its reader?</p>
+      <p>This is how I entered into this course thinking that good writing came down to the right formula. I still search for structure and I don't know if it's the wrong instinct or not. However, I now ask "Who is reading? What do they need?" when beginning a draft, and I let it be rough before it is right. My literacy narrative concluded with the acknowledgement I may have to tolerate my feelings of being lost before I know what I am saying.</p>
+    </div>
+  </article>
+</section>
+
+<section class="view band" id="literacy-narrative">
+  <article class="doc">
+    <h1>Literacy Narrative</h1>
+    <div class="mla">Ding Junfu Nex<br>UWP 001 004</div>
+    <div class="indent" style="margin-top:28px">
+      <p>At the beginning of Year 12 my IB English teacher told our class the first thing that wasn’t about literature. If we were to get top marks on literary analysis we had to have a formula, she said. There wasn’t a single person in the room who was surprised. At this time, I had been on formulas for years and had learned that they worked. In my school in Hong Kong I studied writing through the IB Middle Years and Diploma Programmes, and it wasn’t so much about figuring out what I believed as it was about fitting what I knew into the form that the mark scheme demanded. It helped me to be an efficient and organised writer. It also made me for a long time unable to write anything that didn't have instructions.</p>
+      <p>PEE: Point, Evidence, Explain. Started in Year 8. Each paragraph included a claim, a quotation to support the claim, and an explanation of how the quotation supported the claim. The formula over the next few years became more complex, but it remained fundamentally the same. During the Diploma Programme, my literary analysis essays were structured in the same way. I wrote my introduction and thesis, then 3-4 body paragraphs, each containing a topic sentence, explanation, evidence, and a concluding sentence that ties the evidence back to the thesis. My thesis was backed by 2 paragraphs. One or two challenged it, for I knew that the examiners valued nuance, and that a counterargument was the best means of demonstrating it.</p>
+      <p>This was facilitated by the rubric itself. I argued the points, but the IB criteria not only evaluated what I argued, they also explained how the argument should be organized. I read the mark scheme more carefully than the majority of the texts assigned and treated it as the actual assignment.</p>
+      <p>The most obvious example being my final IB English essay.The question was, “How does the writer examine power struggles in two works that you have read? I selected Shakespeare’s Othello and Ariel Dorfman’s Death and the Maiden. I didn’t come to this exam with an argument. I brought in a stack of “universal” quotes and points: sentences and thoughts from every text that I had memorized that could be used for virtually any power, identity, or conflict prompt. I worked in the exam room as an assemblyman. I correlated the material that I had prepared with the question, put it in the formula and wrote. I never got to the point of really loving either of these texts. They were, in fact, essay stuff, and the formula was such that I didn’t have to be interested in them in order to write about them well.</p>
+      <p>The same applied to Geography: numbers took the place of quotations. My geography papers were four paragraphs long, each presenting a claim, an explanation, some statistics and figures to back it up, and a sentence of nuance to contrast the claim. The prompt was supported by two or three paragraphs, opposed by one or two, and followed by a conclusion that gave a final verdict on the prompt. Like I memorized adaptable quotes to answer English, I memorized adaptable data to answer Geography: statistics and figures that would be general enough to answer any question that would appear on the paper.</p>
+      <p>The formula, in physics and chemistry, was even more specific. Each lab report was organized in the following manner: introduction, method, data presentation, data analysis, explanation of errors, conclusion, and evaluation. Each section was set as marks, so each section needed to be there, even if it didn’t have anything that was meaningful. If I didn’t have an obvious source of error in an experiment, then sometimes I would provide a plausible source of error in order to not lose points for leaving the section too thin. I didn’t see it as a problem at the time. I viewed it as a follow-up to the report. Looking back at this, it was the most obvious example of how the formula had taught me: the structure was paramount, and the thinking could follow.</p>
+      <p>I’m struck now by the fact that to me none of these three types of writing were different. The idea of literary analysis and scientific writing is typically thought of as being at odds with each other, with one being interpretive and the other empirical. They were the same activity, but different templates for me. For all subjects I determined the parts, filled them with prepared material and compared against the rubric.</p>
+      <p>I wasn’t told my writing was generic or robotic and I believe that’s because it wasn’t in the IB. It sounded just as it should. The formula didn’t work for me if I took myself out of that system. As I started writing my college applications, I got prompts that didn’t include any mark scheme, no number of paragraphs required, and no criteria that said what the right order of ideas was. I just couldn’t decide where to start. The skill that I had been working so hard for years was totally reliant on someone else telling me what it should look like and I really didn’t have much without that.</p>
+      <p>John Warner says that students learn to perform rather than to think in writing when schools reward students for meeting formulas and assessment criteria. Kimberly Wesley makes a similar argument against the five-paragraph theme, saying that it provides students with a box to put an idea into instead of a justification for exploring an idea. My experience with this is what they are saying, but not entirely. I don’t think the formulas were detrimental to me. They provided me with structure and they saved me a lot of time in exams, in English and geography there was no time to work out an argument from scratch. I will also continue using the structure of the lab report that I use as a physics student – in science, a predictable format is the key to evaluating and reproducing your work.</p>
+      <p>That’s a habit that even this assignment revealed. There is no set format for the literacy narrative and when I began, I was in the same situation as I was when I first started college applications: lost. The first thing that came to my mind was to find the formula. I am learning to write in college and that feeling might have to be endured for a while until I can figure out what I want to say and then decide on the structure that will support it.</p>
+    </div>
+  </article>
+</section>
+
+<section class="view band" id="research-article">
+  <article class="doc">
+    <h1>Research Article</h1>
+    <div class="mla">Ding Junfu Nex<br>UWP 001 004</div>
+    <h3 class="sec">Cover Memo</h3>
+    <p class="ip">This memo outlines my research project and my questions: “What does existing research reveal about how e-scooters and bikes create pedestrian conflicts (near-misses, sidewalk riding, improper parking) on the UC Davis campus?”</p>
+    <p class="ip">I chose this topic because it is something that a first-year student like me frequently encounters when walking and riding a bike throughout the heart of the campus and seeing people walking in and out of the Memorial Union, walking through people, and parking the scooters on walkways. UC Davis is among the most bike-friendly campuses in the country, and thus a rich and important setting for exploring the results of national research on micromobility and pedestrian safety.</p>
+    <p class="ip">The research project will be done using both primary and secondary sources. This includes peer-reviewed research papers on e-scooter and pedestrian interactions, injury data, parking behavior, etc., and UC Davis institutional reports. For data collection, I will primarily focus on hotspots in the campus settings, make use of my field observations, and carry out a short and quick anonymous student survey. With the help of these efforts, I will compare predicted and observed outcomes at UC Davis.</p>
+    <h3 class="sec">Introduction</h3>
+    <p class="ip">Bikes are among the major components of UC Davis’s identity. The university campus is surrounded all around by bike paths and roundabouts. Every day, thousands of students commute to and from their classes. Over the last few years, bike culture has been mainly characterized by e-bikes and e-scooters. They are quicker, faster, heavier, and are mostly ridden by people who do not have much experience of sharing the road with others. This inexperience results in conflicts between riders and walkers, such as near-miss collisions at crossings, riders moving along the walkway, and scooters parked along the walkways.</p>
+    <p class="ip">Research on this tension has risen in popularity since shared e-scooters became popular in U.S. cities in 2018(Portland Bureau of Transportation, 2019). Initial studies reported issues of congestion in parking areas, riding on sidewalks and speed. Medical researchers also suggested that injury to pedestrians may be underreported since safety data are only collected from riders(Trivedi et al., 2019).</p>
+    <p class="ip">This has been further complicated by parking research. But researchers determine that there are a small number of misparked scooters. They often overestimate data such as the number of bicycles, because of perceptual errors caused by the presence of visual clutter.</p>
+    <p class="ip">However, most of these initiatives are about downtown streets and not on-campus. Campuses differ greatly in many respects: congestion is usually quite dense, but lasts only a short time. Most of the users of the campus are young and haven't had long enough experience and some paths are not separated. A small number of studies completed at university campuses were reviewed and it was found that at two of the campuses, most near-miss and collision events occurred along narrow paths (sidewalks). The campus is not collecting actual pedestrian conflict data and there is no testing of interventions to determine if they are successful at increasing ridership of e-bikes and e-scooters on campus.</p>
+    <p class="ip">In this research I will highlight the findings that current studies have uncovered regarding how e-scooters and bikes are introducing pedestrian conflicts at UC Davis. I think UC Davis’s cycling network helps them get an edge over city studies because it was constructed for conventional bikes, whereas fast-moving traffic now exists as a challenge. Published research and data from my own observations and survey will be used to find out where conflicts are occurring today and the students' opinions of such problems and suggestions.</p>
+    <h3 class="sec">Literature Review</h3>
+    <p class="ip">I reviewed the most detailed local study I could find before creating my own survey. Bhartia and colleagues analyzed the 2024–2025 UC Davis Campus Travel Survey (CTS), which surveyed 4,526 students, faculty and staff with gender and campus role weighting representing the entire campus. For this edition, respondents were asked how many crashes they experienced over the past year and the severity of their most recent crash.</p>
+    <p class="ip">Much of their research has direct relevance for addressing pedestrian conflict. Pedestrian collisions with e-scooters comprised about 7% of all pedestrian crashes, a higher percentage than any other group of riders. According to the authors, this could be because traffic on e-scooters uses sidewalks with pedestrians (Bhartia et al.). E-scooter riders also indicated experiencing the largest percentage of severe injuries with 18.8% of the most recent crashes involving a severe injury, compared with approximately 5% of crashes involving bikes and e-bikes. The authors used the reported crash locations to determine 23 crash hotspots on campus that are predominantly roundabouts and intersections. One such intersection is the California Avenue and Hutchison Drive roundabout adjacent to the Silo bus terminal where there is a large amount of foot traffic and buses travel along with riders that are cutting through the roundabout. One of my three observing locations is the Silo and I use their numbers as a baseline for comparison.</p>
+    <p class="ip">Certain limitations of the CTS can be addressed by my project. It captures crashes, and the frequency of conflicts which pedestrians experience every day without being injured are not represented in crash data. It also doesn't inquire about riding on sidewalks or parked bikes or scooters blocking paths.</p>
+    <p class="ip">The report also highlights the growing popularity of e-scooters and their rising adoption rate. In 2024, the Spin share program recorded 152,833 trips, with 96,892 of them being on e-scooters. The average use of each scooter was 1.6 rides per day compared to an average of 0.6 rides per shared e-bike per day; Spin is switching to 2 scooters per e-bike. During that year the City of Davis received 160 complaints about Spin vehicles and 4,636 riders were warned and 201 were fined. The campus has a speed limit of around 24 km/h which is rarely enforced and not signposted; most riders are unlikely to be aware of this. The cap seems to be aimed mainly at privately-owned scooters and e-bikes; the university determines the top speed of the shared Spin vehicles.</p>
+    <p class="ip">The parking issue must be looked at through the lens of research on other cities. Brown et al. investigated parking behavior in Austin, Texas; Portland, Oregon; San Francisco and Santa Monica, California; and Washington, D.C. Parking behavior was observed on both sides of a busy commercial corridor for three days, eight hours each day, with research assistants defining an improperly parked vehicle as one that blocked access to other travelers. The rate of non-compliance was much lower for micromobility vehicles (0.8% of 865 scooter and bike observations) compared to motor vehicles (24.7% of 2,631 motor vehicle observations) across the five cities. This indicates that “scooter clutter” could be more perceived than real and complaints (160 received in Davis over Spin vehicles) may not be representative of the frequency that scooters block paths. In my own parking counts, I have used the definition of parking “impeding access” as described in Brown et al. to allow comparisons between campus parking and theirs.</p>
+    <p class="ip">My project can overcome the CTS's limitations. It captures crashes; conflicts pedestrians encounter every day without injury cannot be reflected on a crash record. It also doesn't inquire about riding on sidewalks or parked bikes or scooters blocking paths.</p>
+    <h3 class="sec">Methods</h3>
+    <p class="ip">The primary data that I used were two forms of field data, including field observations at the campus hotspot areas and an anonymous student survey.</p>
+    <h4>Secondary Sources</h4>
+    <p class="ip">In the library of UC Davis, I looked through a number of online databases (TRID, Scopus, PubMed, and Google Scholar). I conducted a number of searches and selected “e-scooter,” “e-bike,” “micromobility,” “pedestrian conflict,” “near-miss,” “sidewalk riding,” and “parking compliance” as keywords to get a good sense of the scope of each of the data sources. I have looked especially at published, peer-reviewed papers since 2018 and have followed up on the reference lists of important papers. I provided local context from documents that were not peer-reviewed from UC Davis, and did not utilize them as substantive evidence. Coding was done for each type of conflict (near-miss, sidewalk riding, parking), and for each intervention (geofencing, speed limits, designated parking, education, enforcement).</p>
+    <h4>Field Observations</h4>
+    <p class="ip">Three traffic hot spots: the Memorial Union crossing, the Silo, and the Aggie Roundabout, which is completed after the pilot visits. This will involve three observations a week during peak hours (11:50 -12:50 pm) during the passing periods between lessons at each of these locations. On a tally sheet, I will mark the number of riders by vehicle type (bike, e-bike, e-scooter), number of riders on sidewalks or pedestrian paths, and near-misses (if a pedestrian or a rider slows down or stops and deviates or steps to the side to avoid contact with a vehicle). I will also tally parked micromobility vehicles and document those that obstruct a walkway or ramp, following the definition of “impeding access” used in parking studies.</p>
+    <h4>Student Survey</h4>
+    <p class="ip">An anonymous online five-question survey will be distributed via class, residence hall, and poster, and we will aim to collect at least 50 responses. It explores travel methods; how many near-misses participants have had over the last two weeks and where; participants’ ratings of the on-campus safety of micromobility parking; awareness of campus biking guidelines; and support for potential interventions on a scale of 1–5.</p>
+    <h4>Student survey</h4>
+    <p class="ip">I sent out an anonymous five-question online survey in class and residence hall group chats and hoped to get at least 50 responses. It’s quick— less than a minute to complete:</p>
+    <ol class="survey">
+      <li>How do you usually get around campus? (Walk / Bike / E-bike / E-scooter / Other)</li>
+      <li>In the past two weeks, how many times has a bike, e-bike, or e-scooter almost hit you? (0 / 1–2 / 3–5 / 6+)</li>
+      <li>Where did this happen most often? (Memorial Union / Silo / Aggie roundabout / Somewhere else / Hasn’t happened)</li>
+      <li>How often do parked bikes or scooters block your path? (Never / Sometimes / Often / Almost always)</li>
+      <li>Which change would help most? (Marked scooter parking / Speed limit signs / Separate walking paths / Rider safety education / More enforcement)</li>
+    </ol>
+    <h3 class="sec">Results</h3>
+    <p class="ip">Each of the three sites was observed once, on the weekday noon peak (around 11:50 to 12:50), which encompasses the class change at noon. During the three sessions I observed 4,050 rider passes, 44 near-misses and 268 parked micromobility vehicles. I also obtained 52 survey responses. (Because all results were made by one observer in real time, the total riders should be treated as estimates.)</p>
+    <h4>Field observations: traffic and sidewalk riding</h4>
+    <p class="ip">The e-scooters represented just roughly 10% of riders (around 415 of 4,050), but were the most likely to ride on the sidewalk. The roundabout had the greatest volume of traffic and the crossing at the Memorial Union had the highest percentage of e-scooters (13%).</p>
+    <figure><img src="img/traffic-table.png" alt="Table of rider passes by vehicle type at each site: Memorial Union, Silo and Aggie Roundabout, 4,050 in total" loading="lazy"></figure>
+    <figure><img src="img/sidewalk-chart.png" alt="Bar chart: share of passes on the sidewalk by vehicle type at each site; e-scooters rode on the sidewalk about 10 times as often as bikes" loading="lazy"></figure>
+    <p class="ip">The most sidewalk riding occurred at the Memorial Union, where the sidewalk is the most direct route to the building entry points. About 20% of e-scooter passes took place on the sidewalk across all three locations, compared to about 2% of bike passes.</p>
+    <h4>Near-misses</h4>
+    <p class="ip">During three hours of observation I recorded 44 near-misses, or approximately 1 per four minutes. E-scooters were involved in 15 near-misses (34%) and accounted for about one in ten rider passes, resulting in 36.1 near-misses per 1,000 e-scooter passes, compared to 6.6 per 1,000 bike passes.</p>
+    <figure><img src="img/near-miss-rate-chart.png" alt="Bar chart: near-misses per 1,000 passes; bike 6.6, e-bike 21.5, e-scooter 36.1" loading="lazy"></figure>
+    <p class="ip">The CTS found that e-scooter riders had the highest share of severe injuries (18.8% of their most recent crashes, compared to about 5% for bikes and e-bikes), although the e-scooter figure was based on only 48 crash reports. E-scooters were the vehicle in my data that had the highest rate of conflicts per pass, and the CTS suggests that their crashes were also the most serious.</p>
+    <figure><img src="img/silo-near-miss-chart.png" alt="Bar chart: near-misses in the peak hour; Memorial Union 14, Silo 19, Aggie Roundabout 11" loading="lazy"></figure>
+    <p class="ip">The Silo had the most near-misses (19) and the highest rate per pass (13.8 per 1,000 passes, only a bit higher than the Memorial Union, at 13.3). One of the probable causes is the bus stop – people leave the buses and walk across the roundabout in groups when the riders go to classes. This is in line with the findings of Bhartia et al. that the California Avenue and Hutchison Drive roundabout is a crash hot spot. They determined that crashes were predominantly low-speed and none were hard, and my count indicates that the site generates numerous conflicts, which do not result in reported crashes.</p>
+    <h4>Parking obstruction</h4>
+    <p class="ip">About 8% of parked micromobility vehicles (28 of 365) blocked a walkway or ramp. This is perhaps due to the fact that parking on campus fills up during class changes.</p>
+    <figure><img src="img/parking-table.png" alt="Table of parked vehicles and those blocking a walkway or ramp at each site; 28 of 365 blocking, 8%" loading="lazy"></figure>
+    <p class="ip">19 of the 28 blocking vehicles were e-scooters (68%), though only about 10% of riders were on e-scooters. Typically bikes are locked to racks, and dockless scooters can be left without a rack. The Memorial Union also had the most blocking vehicles (17).</p>
+    <h4>Student survey</h4>
+    <p class="ip">I received 52 responses. Of the 52 students, 40 (77%) reported at least one near-miss over the last 2 weeks. Nineteen students (37%) indicated that parked bikes or scooters block their path often or almost always, which is much higher than the 8% blocking rate that I had observed. This is consistent with studies which indicate that people overestimate the frequency of scooter misparking.</p>
+    <figure><img src="img/survey-location-chart.png" alt="Bar chart: where students reported near-misses; Memorial Union 14, Silo 12, Aggie Roundabout 9, somewhere else 5" loading="lazy"></figure>
+    <p class="ip">Of the 40 students who reported a near-miss, 14 said the Memorial Union and 12 said the Silo, the opposite of what I actually saw, but it’s not that far off. Students may encounter more conflicts at the Memorial Union because they walk there more often, and the Silo’s conflicts come in short bursts when buses arrive.</p>
+    <figure><img src="img/survey-change-chart.png" alt="Bar chart: most wanted change; more enforcement 18, marked scooter parking 16, speed limit signs 10, rider safety education 8, separate walking paths 0" loading="lazy"></figure>
+    <p class="ip">The most votes (18 of 52, 35%) were for more enforcement, followed by marked scooter parking (16, 31%). No one voted for separate walking paths. Parking studies also revealed that bike racks, corrals, and lock-to rules increased compliance.</p>
+    <h4>Comparison with the CTS baseline</h4>
+    <figure><img src="img/cts-comparison-table.png" alt="Table comparing the 2024–25 Campus Travel Survey with my data on what is counted, e-scooter role, the Silo roundabout and parking" loading="lazy"></figure>
+    <p class="ip">The main gap this fills is the one the CTS authors left open: everyday conflicts where no one is hurt. Given that e-scooters were involved in 34% of near-misses and accounted for ~10% of riders, the most transferable interventions would focus specifically on e-scooters. The top contender is marked scooter corrals at the Memorial Union, which had the most sidewalk riding and the most blocking vehicles. At the Silo, pedestrians crossing in groups as buses arrive appear to be the main issue. Clearer pedestrian crossings and right-of-way signs near the bus bays are a better fit for the data than speed enforcement. The current 24 km/h limit should be posted throughout campus, as it would help, particularly for privately owned scooters and e-bikes, as the university has already determined the maximum speed of shared Spin vehicles.</p>
+    <h3 class="sec">Conclusion</h3>
+    <p class="ip">This project posed the questions of how e-scooters and bikes cause pedestrian conflicts on the UC Davis campus. According to published research and the campus CTS for 2024–25, e-scooters already represent a very small, but rapidly increasing, portion of campus traffic and contribute to the most severe types of crashes. My observations are ones that crash data don't capture and are the conflicts of daily life. Nearly 10% of riders' passes involved e-scooters, which made up 34% of near-misses; approximately 20% of e-scooter passes were on the sidewalk, compared to just 2% of bike passes; and they were 68% of parked vehicles blocking walkways.</p>
+    <p class="ip">The issue is also localised in certain areas. Sidewalk riding and obstructive parking go hand in hand at Memorial Union. Conflicts come in bursts when buses unload crowds of pedestrians in the roundabout at the Silo. The patterns indicate specific fixes as opposed to those that affect the entire campus. Marked scooter corrals at the Memorial Union would also help alleviate the issue of people riding up the sidewalk at the approaches to the buildings and of blocked walkways, and it appears that parking research indicates that designated parking increases compliance. More effective crosswalks and right-of-way signage at bus bays at the Silo is a better fit for the data than the speed enforcement. It is a low-cost measure that primarily impacts privately owned scooters and e-bikes and posting the existing speed limit (24 km/h) will do this. Students' number one strategy was the implementation of enforcement; however, this is costly to maintain and would likely work best alongside design changes.</p>
+    <p class="ip">The existing UC Davis bicycle infrastructure was designed for traditional bicycles and my data show that it handles e-scooters worst where pedestrians gather. Currently the campus does not monitor for near-misses or evaluate the effectiveness of the interventions. A next step that would be most useful would be to make a repeatable version of the observation method described here and to conduct experiments with corrals and signage at these two locations to determine the amount of conflict before and after implementation.</p>
+    <h3 class="sec">Limitations</h3>
+    <p class="ip">There are a number of factors that constrain the extent to which the results can be extrapolated. The largest is sampling. The sites were each observed once only – in one weekday noon peak. Three hours of data will not reveal differences over days, weather, across the academic quarter or off-peak hours. The counts are not necessarily representative of typical conditions, but represent the busiest hour at each location and the near-miss rates are indicative of the peak hour at each site rather than of overall campus near-miss rates.</p>
+    <p class="ip">Second, all observations were made by one person in real time. Since we saw over 1,000 rider passes at each site per hour, some were surely missed or miscounted; the 4,050 is an estimate. Some judgment, too, is necessary to identify a near-miss. My definition is fixed; however, there was not a second observer or video to check the consistency of its application. Additionally, small counts make the rates per vehicle unstable: the e-scooter rate of 36.1 per 1,000 passes is based on 15 events and the e-bike rate on just 7 events.</p>
+    <p class="ip">In short, the sample size is small and self-selected. Fifty-two responses were gathered using class chats residence-hall, and poster primary focused on first year students, this results in an over-represent first-year and residential students. In addition, students who also recently experienced a "near-miss" might have been more inclined to respond as well, which could inflate the 77% figure. Answers require two weeks of recall and the choices for location provide overlap – since the Silo is a roundabout, some incidents in the Silo may be confused with the Aggie roundabout. Thus the match-up of the observed locations to the survey locations is only approximate.</p>
+    <p class="ip">Lastly, there are limitations to the CTS comparison. The CTS counts self-reported crashes in the past year from 4,526 respondents, and my data count three hours of observed conflicts. The two sources refer to different scales and to different things, and technically aren't able to be combined statistically.</p>
+    <h3 class="sec">Future Improvements</h3>
+    <p class="ip">The most important improvement is a longer observation time. Retesting at each site on multiple weekdays through off-peak time periods and class changes and at varying points in the quarter would determine if the noon-peak patterns hold. It would also help to compare near-miss rates with greater confidence as each rate would be based upon many more events.</p>
+    <p class="ip">The numbers of counts could be more accurate. Filming each location would allow near-misses and passes to be verified upon review and coding the same footage by a second person to test for consistent application of the near-miss definition. Near-misses could also be scored by severity, based on maybe how sharply someone had to brake or swerve to avoid an incident in order to distinguish between major and minor adjustments.</p>
+    <p class="ip">It is a possibility that the survey could be larger and less self-selected. If sent via official campus email or a random sampling, it will be distributed to commuters and/or upper-year students, as well as first-year residents.</p>
+  </article>
+</section>
+
+<section class="view band" id="bibliography">
+  <article class="doc">
+    <h1>Annotated Bibliography</h1>
+    <div class="mla">Ding Junfu Nex<br>UWP 001 004</div>
+    <div class="entry">
+      <p class="cite">Bhartia, N., Callahan, R., &amp; Abernethy-Cannella, K. (2025). <i>Micro-mobility on the UC Davis campus: Addressing the research gap in e-bike and e-scooter safety and trends</i>. University of California, Davis. <a href="https://piet.ucdavis.edu/sites/g/files/dgvnsk8286/files/media/documents/Micro-mobility%20on%20the%20UC%20Davis%20Campus%20-%20E-scooter%20and%20E-Bike%20Safety%20and%20Trends.pdf">https://piet.ucdavis.edu/sites/g/files/dgvnsk8286/files/media/documents/Micro-mobility%20on%20the%20UC%20Davis%20Campus%20-%20E-scooter%20and%20E-Bike%20Safety%20and%20Trends.pdf</a></p>
+      <p class="ann">Bhartia and his colleagues looked at the Campus Travel Survey taken during the 2024–25 academic year from UC Davis. A total of 4,526 weighted respondents were used in the study of crashes and micromobility trends on campus. This was my most important local source and the baseline for my whole project. Its literature review findings were used in the literature review both for its involvement in approximately 7% of all pedestrian crashes and 18.8% of e-scooter riders' most recent crashes resulting in severe injury. The Spin data (152,833 trips in 2024, 96,892 of which were on e-scooters) and the unposted 24 km/h campus speed limit are also factors I used. The map of 23 crash hotspots it produced guided me to my observation sites, one of which was the Silo roundabout. There are some results in my own data that I compared with the report's hotspot finding at the Silo, where I have near-miss counts. I also used the limits of the report to determine my own contribution, which is only crashes, no near-misses, no sidewalk riding, no blocked paths, so those are my own. The report also has some limitations. This is an internal University report, not a peer reviewed study. The crash information is self- reported and based on a year's recall. Only 48 crash reports result in a 18.8% severe-injury rate for e-scooters. Because of this I used the numbers as a point of comparison, rather than accurate rates.</p>
+    </div>
+    <div class="entry">
+      <p class="cite">Brown, A., Klein, N. J., Thigpen, C., &amp; Williams, N. (2020). Impeding access: The frequency and characteristics of improper scooter, bike, and car parking. <i>Transportation Research Interdisciplinary Perspectives, 4</i>, Article 100099. <a href="https://doi.org/10.1016/j.trip.2020.100099">https://doi.org/10.1016/j.trip.2020.100099</a></p>
+      <p class="ann">Brown et al. observed parking in commercial corridors in five cities in the U.S. They found that just 0.8% of scooters and bikes were parked incorrectly, whereas 24.7% of motor vehicles were parked incorrectly. Three uses that I have made of this source in my paper. My primary evidence that "scooter clutter" might be viewed more than it occurs was found during the literature review. That helped me to read the 160 complaints on Davis about spin without taking them as a measure of how often scooters block paths. In my methods, I used their definition of "impeding access" as my parking counts, to be able to compare my parking counts with theirs. Their results and conclusions were used twice in my results and conclusion. Firstly they helped me with my interpretation of the difference between my counts and the survey: 37% of students indicated their path was often or almost always blocked but only 8% of parked vehicles were in a way that blocked a path. Second, their conclusion of an improvement in compliance with designated parking was supportive of my proposal for marked scooter corrals at the Memorial Union. For my research the biggest drawback is the setting of the study. It examined city commercial streets, not a campus where hundreds of people are riding at one time when switching classes. It also recorded fewer than 900 micromobility vehicles, spotted on a handful of days, in the early days of the dockless scooters. This could be the reason why I had a much higher campus blocking rate (8%) as compared to 0.8% for their campus.</p>
+    </div>
+    <div class="entry">
+      <p class="cite">Portland Bureau of Transportation. (2019). <i>2018 e-scooter findings report</i>. <a href="https://www.portland.gov/transportation/regulatory/escooterpdx/2018-e-scooter-findings-report">https://www.portland.gov/transportation/regulatory/escooterpdx/2018-e-scooter-findings-report</a></p>
+      <p class="ann">This is the city's evaluation of their 2018 shared e-scooter pilot program, one of the first in the U.S. The report includes trip data, public feedback, and complaints, including sidewalk riding, parking, and speeding. I included it in the introduction of this paper to demonstrate that these conflicts have been apparent since the introduction of shared e-scooters to American cities. This led to the conflicts I have identified and coded: near-misses, sidewalk riding, and parking. This research is done downtown and throughout the whole city, helping me demonstrate the gap that my project fills – little research is done on university campuses. However, its limitations restricted its use in my paper. First, it is a city report and therefore is not peer-reviewed. Also, the city evaluated its own pilot program, which may have caused bias. In addition, most of the information regarding conflicts in this report is derived from complaints and voluntary public feedback, which tends to be representative of those who hold strong opinions on the matter. Finally, this is a short pilot program and therefore may not be relevant to the current situation.</p>
+    </div>
+    <div class="entry">
+      <p class="cite">Trivedi, T. K., Liu, C., Antonio, A. L. M., Wheaton, N., Kreger, V., Yap, A., Schriger, D., &amp; Elmore, J. G. (2019). Injuries associated with standing electric scooter use. <i>JAMA Network Open, 2</i>(1), Article e187381. <a href="https://pubmed.ncbi.nlm.nih.gov/30681711/">https://pubmed.ncbi.nlm.nih.gov/30681711/</a></p>
+      <p class="ann">This study examined medical files from two Southern California emergency departments for a year. Out of the 249 patients involved, 228 patients were injured while being a rider and 21 patients while being a non-rider. I used this study in my introduction to show that most injury data revolves around riders and therefore, pedestrian injuries might be underestimated. This helped to validate my research project. Crash and injury data such as that of UC Davis CTS don't take into account those everyday conflicts where nobody ends up going to hospital; thus, I focused on near-miss accidents at university locations. The study has obvious limitations. First of all, it is based only on the cases when patients visit the emergency department, which means that small accidents and all near-misses are excluded. Furthermore, it involves two hospitals in one particular city and the data was collected between 2017-2018 when e-scooters appeared for the first time. There were only 21 non-riders in the sample.</p>
+    </div>
+  </article>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .in{max-width:1240px;margin:auto}
+footer b{color:var(--ink)}
+</style>
+<footer class="band">
+  <div class="in"><b>Final Portfolio</b></div>
+</footer>
+
+<script>
+{
+  const ids=["home","reflection","literacy-narrative","research-article","bibliography"];
+  const show=()=>{
+    const h=location.hash.slice(1);
+    const id=ids.includes(h)?h:"home";
+    for(const v of document.querySelectorAll(".view"))v.classList.toggle("on",v.id===id);
+    for(const a of document.querySelectorAll("nav a")){
+      if(a.getAttribute("href")==="#"+id)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+    }
+    window.scrollTo(0,0);
+  };
+  window.addEventListener("hashchange",show);
+  show();
+}
+</script>
+</body>
+</html>
